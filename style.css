@@ -1,0 +1,85 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0
+}
+.container{
+    max-width: 1000px;
+    margin: 32px auto;
+    padding: 20px;
+    padding-bottom: 32px;
+}
+.header{
+    padding: 32px;
+    border-radius: 8px;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+section{
+    background: #ffffff;
+    padding: 16px;
+    border-radius: 8px;margin-bottom: 16px;
+
+}
+
+
+
+h1 {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    font-size: 250%;
+    font-style: italic; color:brown;
+}
+
+body{
+    background-color: rgb(242, 242, 201) ;
+    line-height: 1.5;
+}
+
+
+p {
+    color: rgb(85, 20, 20); /* set all paragraph text to brown */
+    font-size: 150%;
+}
+
+
+h2:hover {
+    display: flex;
+    justify-content: baseline;
+    font-size: x-large;
+    font-style: italic;
+    color: brown;
+}
+
+
+ul li{
+    color: rgb(85, 20, 20); /* applies rgb(61, 10, 10 to all list items in unordered lists */
+}
+
+ol {
+    color: rgb(85, 20, 20);
+}
+
+.flex-container {
+    display: flex;
+    align-items: center; /* centers items horizontally */
+    /* other values: flex-start, flex-end, space-between, space-around, space-evenly */
+}
+
+p {
+    font-size: 115%;
+    color: rgb(85, 20, 20); /* applies rgb(61, 10, 10 to all paragraph text */
+}
+
+footer{
+    text-align: center;
+    margin-top: 8px;
+}
+
+img:hover{
+    border-radius: 6px;
+    transition: transform .22s ease;
+    transform: translateY(-4px) scale(1.02);
+}
